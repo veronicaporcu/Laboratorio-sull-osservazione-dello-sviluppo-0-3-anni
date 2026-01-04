@@ -2,7 +2,8 @@
 
 Il lavoro si è concentrato principalmente sull'osservazione e descrizione dei comportamenti di 2 bambini di 10 mesi attraverso l’utilizzo di strumenti di valutazione (check-list) per monitorare comportamenti, autonomia, attaccamento e sviluppo cognitivo-emotivo. La finalità del progetto è stata quella di mettere in pratica gli strumenti di osservazione sistematica e oggettiva per la valutazione dello sviluppo tipico o atipico del bambino.
 
-![fra_2246_27e9eba3-527a-4c9d-a042-923af11d17be copia](https://github.com/user-attachments/assets/475e297a-480c-4233-a3ab-c026175f509e)
+![fra_2246_27e9eba3-527a-4c9d-a042-923af11d17be copia](https://github.com/user-attachments/assets/475e297a-480c-4233-a3ab-c026175f509e) <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/bbca718d-755f-4141-a23c-e949528c5ee7" />
+
 
 
 #### Descrizione narrativa del video osservato
